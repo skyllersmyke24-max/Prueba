@@ -1,0 +1,36 @@
+Lista de nombre de desarrolador (correo nombre registro):
+vsantiagoa@sunat.gob.pe Santiago Abal Victor Hugo 562B
+vchacaliazad@sunat.gob.pe Chacaliaza de la Cruz Victor Francisco 8433
+hmitta@sunat.gob.pe Mitta Velasquez Hans Miguel 364A
+nhau@sunat.gob.pe Hau Morino Naoto Jeng NS39
+dpinedo@sunat.gob.pe Pinedo Vergaray Dany Markov NT04
+rrevoredoot@sunat.gob.pe Revoredo Otoya Ramesh Devanand 417A
+efernandezc@sunat.gob.pe Fernandez Cueva Erick Willians 357B
+jcasquino@sunat.gob.pe Casquino Gonzales Julio Cesar NR97
+fsierra@sunat.gob.pe Sierra Tintaya Fritz 8627
+jliberato@sunat.gob.pe Liberato Conde Jessica Adriana NS61
+evelav@sunat.gob.pe Vela Vargas Einstein 485A
+fherreraa@sunat.gob.pe Herrera Aguayo Fabian Alexander 730A
+calfaroj@sunat.gob.pe Alfaro Juarez Carlos Eduardo AH19
+mzevallosy@sunat.gob.pe Zevallos Yagui Miriam Lorena 500A
+acayaog@sunat.gob.pe Cayao Gamonal Anabell Jackelin 353B
+friofriob@sunat.gob.pe Riofrio Barrientos Frank Carlo 880A
+xalvarez@sunat.gob.pe Alvarez Baldeon Xenia 543A
+
+Lista de responsable de mantenimiento (correo nombre registro): 
+efernandezc@sunat.gob.pe Fernandez Cueva Erick Willians 357B
+jcasquino@sunat.gob.pe Casquino Gonzales Julio Cesar NR97
+efernandezc@sunat.gob.pe Fernandez Cueva Erick Willians 357B
+mcamposp@sunat.gob.pe Campos Perez Monica Milagros NR90
+lquiroz@sunat.gob.pe Quiroz Puma Laddy Beatriz 7517
+dpinedo@sunat.gob.pe Pinedo Vergaray Dany Markov NT04
+kburgago@sunat.gob.pe Burga Gonzales Katherine Del Milagro 374C
+wlagosp@sunat.gob.pe Lagos Povis Wilfredo 763A
+emogollon@sunat.gob.pe Mogollon Guerra Edith Johana 7760
+nguerra@sunat.gob.pe Guerra Galvez Nicol Percy 296A
+acayaog@sunat.gob.pe Cayao Gamonal Anabell Jackelin 353B
+mrosazza@sunat.gob.pe Rosazza Osorio Mario Eduardo 8703
+xalvarez@sunat.gob.pe Alvarez Baldeon Xenia 543A
+smanriquema@sunat.gob.pe Manrique Maravi Susana 9418
+ 
+
