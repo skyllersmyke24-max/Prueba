@@ -1,0 +1,12 @@
+Campo Dependencia de RSIRAT: IMG/001.png
+Campo Contraseña de RSIRAT: IMG/024.png
+
+
+Ahora 001 sera Dependencia, 002 contraseña, una vez logueado correctamente se buscara 003 (Seguimiento de valores) X2 clics, 
+luego 004 (Reportes Operativos) (busqueda y clic), luego busqueda de 005 (Estado de adeudos) x2 clics. luego se busca 006 (caotura de RUC) x2 clics, digitación de RUC, luego 007 (etapa basica) (clic en lado derecho centro y digitación 03),
+luego busqueda y clic en lado derecho centro 008 (Etapa Alterna), luego busqueda y clic en 009 (esta opción marca todas las opciones), luego presionar Alt + A, luego buscar y clic 010, luego busqueda de 011 y un tecla espacio. luego 012 busqueda, si aparece presionar ALT + A, LUEGO UN RACE ENTRE 013_A y 013_B,
+para el caso de 013_A, presionar la tecla espacio, y considerar ruc como Reporte No generado por la no existencia de datos que cumplan condifcion ingresada. 
+Y para pasar al siguiente, en el caso haya ganado 13_A. Se debera hacer clic x2 en 005_A.
+y volver a buscar 006, 007, digitacion, 008, etc. bucle.
+Para el caso de 013_B, se debera dar tecla espacio. y buscar 014 clic. clic en 015, luego busqueda y clic en 016. Busqueda y clic en 017, busqueda de 018 y ALT + S. busqueda de 019 y ALT + S. LUEGO CLIC EN 020.   Aqui a la espera de abrir de que se abra un archivo word. el cual debera guardarse (ya que ya viene con un nombre de archivo y guardarse en la ruta del ejecutable) y cerrarse, una vez guardado en la ruta, cerrado. se debera volver a seleccionar la pestaña del rsirat. y en caso hay otro ruc más, se dara clic en 005_A, bucle. Quiero que  reuses algunas busquedas de OT PROJECT, que es otro proyecto que realiza selecciones mediante capturas. Quiero que copies el mismo metodo de inicio, si elegir por logueo con contraseña rsirat o la opción que el rsirat se encuentra abierto. Antes de crear el codigo dime si entendiste
+
